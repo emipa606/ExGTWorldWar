@@ -1,5 +1,9 @@
 # Changelog for ExGTWorldWar
 
+1.7.1 - Translation reupload
+Used DeepL to update translations for German, ChineseSimplified, French, ChineseTraditional
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 

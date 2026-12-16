@@ -4,6 +4,6 @@
   <JobDef>
     <defName>MYDE_ExGTWorldWar_Job_SelfHealing</defName>
     <driverClass>MYDE_ExGTWorldWar.JobDriver_SelfHealing</driverClass>
-    <reportString>自我修复</reportString>
+    <reportString>Self-repair</reportString>
   </JobDef>
 </Defs>
